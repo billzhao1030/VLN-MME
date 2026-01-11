@@ -1,0 +1,9 @@
+*.pyc
+*.ipynb
+
+/data
+/src/outputs
+/src/preprocess
+*__pycache__
+*note*
+.vscode

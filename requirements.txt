@@ -1,0 +1,30 @@
+# ---- PyTorch (CUDA 11.8) ----
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.6.0
+torchvision==0.21.0
+torchaudio==2.6.0
+
+# ---- Qwen-VL utilities ----
+qwen-vl-utils[decord]==0.0.8
+
+accelerate
+transformers
+datasets
+google-genai
+gradio
+huggingface_hub
+langchain-core
+langchain-openai
+matplotlib
+networkx
+numpy
+omegaconf
+openai
+pandas
+Pillow
+plotly
+py360convert
+PyYAML
+requests
+tqdm
+opencv-python
